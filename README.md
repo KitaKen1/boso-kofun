@@ -161,3 +161,7 @@
 
 - 図1は国土地理院の[数値標高モデルの更新範囲](https://www.gsi.go.jp/gazochosa/gazochosa41019.html)と国土交通省の[国土数値情報「行政区域」](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html)を加工し、房総半島周辺を抜き出した。
 - 図2〜7は国土地理院の[標高タイル（DEM1A）](https://maps.gsi.go.jp/development/hyokochi.html)を加工して作成した。図4の湯坂の道路は、国土地理院の[ベクトルタイル](https://github.com/gsi-cyberjapan/gsimaps-vector-experiment)を重ねて示した。
+
+## ヒストリー
+
+- 2027年1月1日公開　[Wayback Machineで初版を見る](https://web.archive.org/web/20270101064132/https://github.com/KitaKen1/boso-kofun)
